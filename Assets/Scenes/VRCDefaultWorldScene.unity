@@ -26,7 +26,7 @@ RenderSettings:
   m_AmbientIntensity: 1
   m_AmbientMode: 1
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
-  m_SkyboxMaterial: {fileID: 2100000, guid: c0658cf281e483e49be0c52e5774e4d0, type: 2}
+  m_SkyboxMaterial: {fileID: 2100000, guid: ef82d36890e8f7447ac17955925a997d, type: 2}
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 3
@@ -498,6 +498,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   spawns:
   - {fileID: 3480278762663400089}
+  spawnRadius: 0.2
   spawnOrder: 2
   spawnOrientation: 0
   ReferenceCamera: {fileID: 1069902874}
@@ -524,10 +525,10 @@ MonoBehaviour:
   useAssignedLayers: 0
   DynamicPrefabs: []
   DynamicMaterials:
-  - {fileID: 2100000, guid: 31f2ae7491c80844482daa81a8bf1c49, type: 2}
-  - {fileID: 2100000, guid: 2e596921596ab9647a1dc816108fdf46, type: 2}
-  - {fileID: 2100000, guid: 31c718443feea12479eeb1796c7927e4, type: 2}
-  - {fileID: 2100000, guid: 31204fdffd987824e8225d460177aa68, type: 2}
+  - {fileID: 2100000, guid: 4488938efe19354468af52ef082203e5, type: 2}
+  - {fileID: 2100000, guid: 61e5b10c125865640827169dbfb0cfff, type: 2}
+  - {fileID: 2100000, guid: 1a7a949a03dd3e342b43e3ad6727d48e, type: 2}
+  - {fileID: 2100000, guid: c8af8efe00be4764da62cb4d146b0bcf, type: 2}
   LightMapsNear: []
   LightMapsFar: []
   LightMode: 0
@@ -654,7 +655,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31204fdffd987824e8225d460177aa68, type: 2}
+  - {fileID: 2100000, guid: c8af8efe00be4764da62cb4d146b0bcf, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0

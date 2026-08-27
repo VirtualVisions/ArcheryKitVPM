@@ -1,4 +1,3 @@
-using System.Collections.Generic;
 using UdonSharpEditor;
 using UnityEditor;
 using UnityEditor.Callbacks;
@@ -6,35 +5,39 @@ using UnityEngine;
 using Vowgan.Contact;
 using VRC.Udon;
 
-namespace Vowgan.ArcheryKit
+namespace Vowgan.ArcheryKit.Editor
 {
-    public class ArcheryPostProcessScene : MonoBehaviour
+    public static class ArcheryPostProcessScene
     {
-        // Run one step before Contact's PPS does
+        // This runs before Contact's PPS callback.
         [PostProcessScene(-101)]
         public static void PostProcessScene()
         {
-            ArrowPool[] pools = FindObjectsByType<ArrowPool>(FindObjectsInactive.Include, FindObjectsSortMode.None);
+            ArrowPool[] pools = Object.FindObjectsByType<ArrowPool>(FindObjectsInactive.Include, FindObjectsSortMode.None);
+            
+            //TODO: At present, this instantiation process bricks any scripts instantiated this way as a child to a
+            // PlayerObject component. Until that is resolved, the "Fill Arrow Pool" button on the ArrowPool component
+            // should be used for populating arrows.
+            /*
             foreach (ArrowPool pool in pools)
             {
                 List<ArrowProp> arrows = new();
                 for (int i = 0; i < pool.ArrowCount; i++)
                 {
-                    GameObject arrow = (GameObject)PrefabUtility.InstantiatePrefab(pool.ArrowPrefab, pool.transform);
+                    ArrowProp arrow = Instantiate(pool.ArrowPrefab, pool.transform);
+                    arrow.transform.localPosition = Vector3.zero;
                     arrow.name = $"Arrow {i}";
-
-                    ArrowProp arrowProp = arrow.GetComponent<ArrowProp>();
-                    arrowProp.Pool = pool;
-                    arrows.Add(arrowProp);
+                    arrow.Pool = pool;
+                    arrows.Add(arrow);
                 }
                 
                 pool.Arrows = arrows.ToArray();
             }
+            */
             
-            ContactAudioPlayer audioPlayer = FindObjectOfType<ContactAudioPlayer>();
-            if (!audioPlayer)
+            ContactAudioPlayer audioPlayer = Object.FindObjectOfType<ContactAudioPlayer>();
+            if (!audioPlayer) // If there's no audio player, but we need one...
             {
-                // If there's no audio player, but we need one...
                 if (pools.Length != 0)
                 {
                     GameObject contactObj = new GameObject("Contact Audio Player");
@@ -48,13 +51,13 @@ namespace Vowgan.ArcheryKit
                 }
             }
 
-            ArrowTargetBase[] targetBases = FindObjectsByType<ArrowTargetBase>(FindObjectsInactive.Include, FindObjectsSortMode.None);
+            ArrowTargetBase[] targetBases = Object.FindObjectsByType<ArrowTargetBase>(FindObjectsInactive.Include, FindObjectsSortMode.None);
             foreach (ArrowTargetBase target in targetBases) target.AudioPlayer = audioPlayer;
             
-            ArrowProp[] arrowProps = FindObjectsByType<ArrowProp>(FindObjectsInactive.Include, FindObjectsSortMode.None);
+            ArrowProp[] arrowProps = Object.FindObjectsByType<ArrowProp>(FindObjectsInactive.Include, FindObjectsSortMode.None);
             foreach (ArrowProp arrow in arrowProps) arrow.AudioPlayer = audioPlayer;
 
-            TimeTrial[] timeTrials = FindObjectsByType<TimeTrial>(FindObjectsInactive.Include, FindObjectsSortMode.None);
+            TimeTrial[] timeTrials = Object.FindObjectsByType<TimeTrial>(FindObjectsInactive.Include, FindObjectsSortMode.None);
             foreach (TimeTrial trial in timeTrials) trial.AudioPlayer = audioPlayer;
             
         }
