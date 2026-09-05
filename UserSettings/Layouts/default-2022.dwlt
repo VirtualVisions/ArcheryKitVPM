@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 2560
     height: 1349.3334
   m_ShowMode: 4
-  m_Title: Hierarchy
+  m_Title: VRChat SDK
   m_RootView: {fileID: 8}
   m_MinSize: {x: 875, y: 300}
   m_MaxSize: {x: 10000, y: 10000}
@@ -75,7 +75,7 @@ MonoBehaviour:
   m_MinSize: {x: 100, y: 100}
   m_MaxSize: {x: 8096, y: 16192}
   vertical: 1
-  controlID: 217
+  controlID: 151
 --- !u!114 &4
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -95,8 +95,8 @@ MonoBehaviour:
     y: 0
     width: 748.6667
     height: 474.6667
-  m_MinSize: {x: 100, y: 100}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 101, y: 121}
+  m_MaxSize: {x: 4001, y: 4021}
   m_ActualView: {fileID: 29}
   m_Panes:
   - {fileID: 17}
@@ -275,7 +275,7 @@ MonoBehaviour:
   m_MinSize: {x: 400, y: 100}
   m_MaxSize: {x: 32384, y: 16192}
   vertical: 0
-  controlID: 215
+  controlID: 149
 --- !u!114 &12
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -328,7 +328,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 100}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 0
-  controlID: 216
+  controlID: 150
 --- !u!114 &14
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -348,8 +348,8 @@ MonoBehaviour:
     y: 0
     width: 302.66666
     height: 1299.3334
-  m_MinSize: {x: 200, y: 200}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 202, y: 221}
+  m_MaxSize: {x: 4002, y: 4021}
   m_ActualView: {fileID: 26}
   m_Panes:
   - {fileID: 26}
@@ -366,7 +366,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: InspectorWindow
+  m_Name: VRCSdkControlPanel
   m_EditorClassIdentifier: 
   m_Children: []
   m_Position:
@@ -375,15 +375,15 @@ MonoBehaviour:
     y: 446
     width: 794.66675
     height: 853.3334
-  m_MinSize: {x: 276, y: 121}
-  m_MaxSize: {x: 4001, y: 4021}
-  m_ActualView: {fileID: 27}
+  m_MinSize: {x: 516, y: 600}
+  m_MaxSize: {x: 516, y: 2000}
+  m_ActualView: {fileID: 28}
   m_Panes:
   - {fileID: 27}
   - {fileID: 16}
   - {fileID: 28}
-  m_Selected: 0
-  m_LastSelected: 2
+  m_Selected: 2
+  m_LastSelected: 0
 --- !u!114 &16
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -1047,9 +1047,9 @@ MonoBehaviour:
   m_PlayAudio: 0
   m_AudioPlay: 0
   m_Position:
-    m_Target: {x: -0.56176794, y: 1.8138616, z: -1.285206}
+    m_Target: {x: -5.767, y: 0.736, z: -1.101}
     speed: 2
-    m_Value: {x: -0.56176794, y: 1.8138616, z: -1.285206}
+    m_Value: {x: -5.767, y: 0.736, z: -1.101}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1095,13 +1095,13 @@ MonoBehaviour:
     m_GridAxis: 1
     m_gridOpacity: 0.5
   m_Rotation:
-    m_Target: {x: 0.035915717, y: -0.068301775, z: 0.0024017943, w: 0.9971195}
+    m_Target: {x: 0.105264165, y: -0.10165432, z: 0.010759653, w: 0.98928183}
     speed: 2
-    m_Value: {x: 0.03591198, y: -0.06829467, z: 0.0024015445, w: 0.9970157}
+    m_Value: {x: 0.1052532, y: -0.10164373, z: 0.010758531, w: 0.9891788}
   m_Size:
-    m_Target: 4.810271
+    m_Target: 0.8462294
     speed: 2
-    m_Value: 4.810271
+    m_Value: 0.88610405
   m_Ortho:
     m_Target: 0
     speed: 2
@@ -1280,7 +1280,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets
+    - Packages/com.vowgan.archery-kit/Runtime/Bows
     m_Globs: []
     m_OriginalText: 
     m_ImportLogFlags: 0
@@ -1288,16 +1288,16 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 16
   m_LastFolders:
-  - Assets
+  - Packages/com.vowgan.archery-kit/Runtime/Bows
   m_LastFoldersGridSize: 16
   m_LastProjectPath: D:\Development\Repositories\ArcheryKitVPM
   m_LockTracker:
     m_IsLocked: 0
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 79}
-    m_SelectedIDs: 6a6b0000
-    m_LastClickedID: 27498
-    m_ExpandedIDs: 000000006a6b00009c6b0000b06b0000b86b0000bc6b00009ca9010000ca9a3bffffff7f
+    scrollPos: {x: 0, y: 0}
+    m_SelectedIDs: 406c0000
+    m_LastClickedID: 27712
+    m_ExpandedIDs: 000000001e6c0000206c0000226c0000246c000000ca9a3bffffff7f
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1325,7 +1325,7 @@ MonoBehaviour:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs: 
     m_LastClickedID: 0
-    m_ExpandedIDs: 000000006a6b0000
+    m_ExpandedIDs: 000000001e6c0000206c0000226c0000246c0000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1356,18 +1356,18 @@ MonoBehaviour:
     m_ExpandedInstanceIDs: 94680000e2790000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
-      m_Name: 
-      m_OriginalName: 
+      m_Name: Archery Set PlayerObject
+      m_OriginalName: Archery Set PlayerObject
       m_EditFieldRect:
         serializedVersion: 2
         x: 0
         y: 0
         width: 0
         height: 0
-      m_UserData: 0
+      m_UserData: 32598
       m_IsWaitingForDelay: 0
       m_IsRenaming: 0
-      m_OriginalEventType: 11
+      m_OriginalEventType: 0
       m_IsRenamingFilename: 1
       m_ClientGUIView: {fileID: 6}
     m_CreateAssetUtility:
@@ -1909,7 +1909,7 @@ MonoBehaviour:
       scrollPos: {x: 0, y: 0}
       m_SelectedIDs: 
       m_LastClickedID: 0
-      m_ExpandedIDs: b4daf7ff08dbf7ff72e5f7ffae3df8ffc63df8ff544bf8ff4432f9ff5c32f9ffa83cf9ff2e5df9ff465df9ff8867f9ffcc84f9ffe484f9ff228ff9ff4aa5f9ff62a5f9ff94b2f9ffd837fafff037faffb644faff7c6efaffd06efaffee7bfaff688afaffbe8afaffc28afaffc68afaffd68afaffdc8afaff84a3faffd8a3faffa4b0faff2ed0faff82d0faff4eddfaffaeebfaff02ecfaff20f9faff3824fbff8c24fbffa631fbff664efbffba4efbffd45bfbffd298fbffea98fbffbaa5fbff34b6fbff4cb6fbff52c0fbffbed1fbffd6d1fbfff4defbff72eefbff90eefbffaeeefbffcceefbffeaeefbff08effbff26effbff44effbff62effbff80effbffdeeffbffe6effbff5af0fbff5221fcff6a21fcff742bfcff6239fcff7a39fcff9446fcff98b6fcffb0b6fcff0ce1fcffb65efdffce5efdff2689fdff3a75feff5275feffae9ffeffea2cffffa634ffff983cffff0c3dffffea61ffff5e62ffff466fffffba6fffffd6faffff5e620000bc6200009063000054c6000082c70000162d01001a2f01003a2f0100702f01006c3001004c3101005c310100543201005c3201009c340100de340100dc3501005a3601006e36010072370100ce380100723a0100a63a0100ae3a0100ea3a0100a23c0100183d0100c03e0100f0950100989701006c9c01007a9d010028a001002ea0010036a00100f6a00100aca3010070a4010098a50100e0a6010016dc0100bedd010092e20100a0e301001ce70100d2e9010096ea0100beeb010006ed0100e01e02003a2202009831020096340200f2340200a0350200243602000866020062690200cc780200267c0200d47c0200a07d020070b502006eb80200cab8020078b9020044ba020020e3020002e502007ae6020028e70200f4e7020040f702009afa020048fb020014fc0200a01103002e120300b61303002a14030088150300361603000217030088170300f8170300043003009430030050320300d03203006c340300e03603005037030046660300dc68030040690300006c0300027f030006930300a493030082950300ca9503003a9603004697030098970300ea9803001a99030040990300d4990300229a0300549a030078d70300
+      m_ExpandedIDs: c657feffde57feff1065feffecb0feff3cb1feff6ebefeff2230ffff7630ffff243effffd6faffff3a620000fe6200005a6300008e950000469700001e99000054990000
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
