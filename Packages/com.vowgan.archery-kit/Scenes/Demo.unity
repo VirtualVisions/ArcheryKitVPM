@@ -5435,7 +5435,7 @@ PrefabInstance:
         type: 3}
       propertyPath: DynamicMaterials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 198b0256ab83c7b4ca2ff7f3d6016a39, type: 2}
+      objectReference: {fileID: 10306, guid: 0000000000000000f000000000000000, type: 0}
     - target: {fileID: 6759095419728963412, guid: 8894fa7e4588a5c4fab98453e558847d,
         type: 3}
       propertyPath: DynamicMaterials.Array.data[1]
@@ -5455,27 +5455,27 @@ PrefabInstance:
         type: 3}
       propertyPath: DynamicMaterials.Array.data[4]
       value: 
-      objectReference: {fileID: 2100000, guid: 6b96979cf905d4c4286a731f8df88210, type: 2}
+      objectReference: {fileID: 2100000, guid: 43d6fae4417883a42998ca1c4f49a4ff, type: 2}
     - target: {fileID: 6759095419728963412, guid: 8894fa7e4588a5c4fab98453e558847d,
         type: 3}
       propertyPath: DynamicMaterials.Array.data[5]
       value: 
-      objectReference: {fileID: 2100000, guid: 43d6fae4417883a42998ca1c4f49a4ff, type: 2}
+      objectReference: {fileID: 2100000, guid: 6b96979cf905d4c4286a731f8df88210, type: 2}
     - target: {fileID: 6759095419728963412, guid: 8894fa7e4588a5c4fab98453e558847d,
         type: 3}
       propertyPath: DynamicMaterials.Array.data[6]
       value: 
-      objectReference: {fileID: 10306, guid: 0000000000000000f000000000000000, type: 0}
+      objectReference: {fileID: 2100000, guid: 198b0256ab83c7b4ca2ff7f3d6016a39, type: 2}
     - target: {fileID: 6759095419728963412, guid: 8894fa7e4588a5c4fab98453e558847d,
         type: 3}
       propertyPath: DynamicMaterials.Array.data[7]
       value: 
-      objectReference: {fileID: 2100000, guid: 11069d45b096ace488935f997db81dcb, type: 2}
+      objectReference: {fileID: 2100000, guid: b43ec9a4750cb5b4e9c3c21e78ffe9c9, type: 2}
     - target: {fileID: 6759095419728963412, guid: 8894fa7e4588a5c4fab98453e558847d,
         type: 3}
       propertyPath: DynamicMaterials.Array.data[8]
       value: 
-      objectReference: {fileID: 2100000, guid: b43ec9a4750cb5b4e9c3c21e78ffe9c9, type: 2}
+      objectReference: {fileID: 2100000, guid: 11069d45b096ace488935f997db81dcb, type: 2}
     - target: {fileID: 6759095419728963412, guid: 8894fa7e4588a5c4fab98453e558847d,
         type: 3}
       propertyPath: DynamicMaterials.Array.data[9]
@@ -14513,6 +14513,11 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 4473650806793567583, guid: bedb88b78f3d3b54bbda1616ab851cb1,
         type: 3}
+    - target: {fileID: 5151624998044471950, guid: bedb88b78f3d3b54bbda1616ab851cb1,
+        type: 3}
+      propertyPath: _usePreviewLine
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5151624998044471950, guid: bedb88b78f3d3b54bbda1616ab851cb1,
         type: 3}
       propertyPath: serializationData.Prefab

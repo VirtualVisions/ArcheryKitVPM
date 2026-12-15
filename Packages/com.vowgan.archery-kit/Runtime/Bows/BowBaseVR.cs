@@ -87,7 +87,7 @@ namespace Vowgan.ArcheryKit
                     NockBone.LookAt(AimingPivot.position);
 
                     Quaternion targetRotation = Quaternion.LookRotation(AimingPivot.position - NockBone.position);
-                    UpdateBow(Mathf.Abs(nockBoneLocalPosition.z), Nocked, targetRotation * Vector3.forward);
+                    UpdateBow(Mathf.Abs(nockBoneLocalPosition.z), Nocked && _usePreviewLine, targetRotation * Vector3.forward);
                     break;
             }
         }
